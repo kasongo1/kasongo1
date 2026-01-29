@@ -1,60 +1,59 @@
-# ![logo](https://url.bwmxmd.online/Adams.anlm4vmd.jpg) kasongo1 / kasong254
+<!-- Profile README for bwmxmd254 -->
 
-🤖 WhatsApp Bot — XMD Engine  
-Speed • Stability • Smart Responses
 
-Built by: [@Bwmxmd254](https://github.com/Bwmxmd254), [@Keithkeizzah](https://github.com/Keithkeizzah) & [@mauricegift](https://github.com/mauricegift)
+<p align="center">
+  <img src="https://github.com/bwmxmd254.png" width="250" height="250" alt="Ibrahim Adams - bwmxmdtech" style="border-radius:50%" />
+</p>
 
----
 
-✨ Quick Links
-- Repository: https://github.com/kasongo1
-- Username: kasongo1
-- Handle / display: kasong254
+<h1 align="center">👤 Ibrahim Adams</h1>
+<h3 align="center">Developer & Founder of BWM XMD</h3>
+<p align="center"><em>Building web tools, APIs, and smart Android apps.</em></p>
 
 ---
 
-About
------
-Hello! I'm kasongo1 (aka kasong254). I contribute to a fast, stable and smart WhatsApp Bot powered by the XMD Engine. The bot focuses on real-world usefulness: reliability at scale, low-latency responses, and context-aware interactions.
+## 📌 About Me
 
-Features
---------
-- ⚡ XMD Engine: optimized for speed and low-latency replies
-- 🛡️ Stability-first design with reconnect and retry strategies
-- 🤖 Smart responses with contextual awareness and configurable flows
-- 🔌 WhatsApp integration for automated workflows and chat automation
-- 🧩 Modular: plugin-friendly architecture for adding custom handlers
-
-Tech stack (example)
---------------------
-- XMD Engine (core)
-- WhatsApp API / Web socket based connector
-- Node.js / TypeScript (typical runtime) — adapt as needed
-- Redis (session/cache) and a lightweight DB for persistence
-
-
-Usage highlights
-----------------
-- Quick commands: !help, !status, !restart (bot owner), !ping
-- Admin controls: manage sessions, view logs, restart worker nodes
-- Extend: add a handler module in /plugins and register it in the engine
-
-Contributors
-------------
-- [@Bwmxmd254](https://github.com/Bwmxmd254)
-- [@Keithkeizzah](https://github.com/Keithkeizzah)
-- [@mauricegift](https://github.com/mauricegift)
-
-Contact
--------
-- Repo: https://github.com/kasongo1
-- For faster responses, reach out to the contributors on GitHub or the project's preferred chat.
-
-License
--------
-Add your license here (e.g. MIT) — update this file in the repo to reflect the chosen license.
+- 🚀 Founder of **BWM XMD**
+- 💻 Web Developer & API Engineer
+- 🛠️ Specialized in: **React, TypeScript, Node.js, Kotlin, Jetpack Compose**
+- 🧰 Projects include tools for automation, media, downloads, and web utilities
 
 ---
 
-Want a custom variation (dark banner, SVG logo, or CI status badges)? I can create alternate header images, badges, or a ready-to-use profile README tailored to your GitHub profile.
+## 🚀 Projects
+
+Explore all my projects at 👉 [bwmxmd.online](https://bwmxmd.co.ke)
+
+---
+
+## 📱 Socials
+
+[![X (Twitter)](https://img.shields.io/badge/X-%40ibrahimaitech-black?style=flat&logo=x)](https://twitter.com/ibrahimaitech)
+[![Instagram](https://img.shields.io/badge/Instagram-%40bwm__xmd__official-purple?style=flat&logo=instagram)](https://instagram.com/bwm_xmd_official)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-green?style=flat&logo=whatsapp)](https://wa.me/)
+
+---
+
+## 💻 Tech Stack
+
+- **Frontend:** React, Tailwind CSS  
+- **Backend:** Node.js, Supabase, Express  
+- **Mobile:** Kotlin + Jetpack Compose  
+- **Hosting:** Vercel, Render, GitHub Pages  
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=bwmxmd254&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bwmxmd254&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
+
+---
+
+## ⚡ Quote
+
+> *"Powering digital tools for tomorrow – BWM XMD by Ibrahim Adams."*
